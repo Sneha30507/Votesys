@@ -1,0 +1,122 @@
+body {
+  background-color: #add8e6;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.link {
+  color: #000;
+  margin-right: 30px;
+  font-size: 20px;
+  text-decoration: none;
+  transition: all .3s;
+}
+
+.link:hover {
+  color: #ff4500;
+  text-shadow: 0 0 10px #0ff;
+}
+
+nav {
+  margin-top: 10px;
+  margin-bottom: 8px;
+  margin-left: 40px;
+  padding: 15px;
+}
+
+.container {
+  background-image: url("https://static.vecteezy.com/system/resources/previews/011/263/901/original/vote-voting-and-election-concept-on-virtual-screen-polling-ballot-online-elections-electronic-voting-technology-e-ballot-check-mark-closeup-finger-about-to-press-a-button-illustration-vector.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  display: flex;
+}
+
+.login-form {
+  backdrop-filter: blur(8px);
+  color: #fff;
+  background: #0006;
+  border: 1px solid #ffffff4d;
+  border-radius: 15px;
+  width: 350px;
+  height: 400px;
+  margin-right: 50%;
+  padding: 20px;
+  transition: all .4s;
+}
+
+.login-form input {
+  color: #fff;
+  background: #ffffff26;
+  border: none;
+  border-radius: 8px;
+  width: 90%;
+  padding: 12px;
+}
+
+.login-form input:focus {
+  outline: none;
+  box-shadow: 0 0 15px #0ff;
+}
+
+.login-form button {
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  border: none;
+  border-radius: 8px;
+  width: 40%;
+  margin-left: 20px;
+  padding: 12px;
+  transition: all .3s;
+}
+
+.login-form button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px #0ff;
+}
+
+.login-form h2, .login-form1 h2 {
+  text-align: center;
+  align-items: center;
+}
+
+.login-form:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 25px #0ff;
+}
+
+.login-form1 {
+  background-color: #4ea4e2;
+  border: 3px solid #f5f5f5;
+  border-radius: 10px;
+  width: 400px;
+  height: 550px;
+  padding: 20px;
+}
+
+.container1 {
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  display: flex;
+}
+
+.login-form1 input {
+  border-radius: 5px;
+  width: 85%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+.login-form1 button {
+  border-radius: 5px;
+  width: 40%;
+  margin-left: 15px;
+  padding: 10px;
+}
+/*# sourceMappingURL=Online Voting.a5fbfa1f.css.map */
